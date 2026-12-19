@@ -1,0 +1,1 @@
+# quotex-otc-ai-signal
